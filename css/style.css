@@ -1,0 +1,24 @@
+#boxes .card{
+    min-width: 260px;
+}
+
+#learn img{
+    height: ;
+}
+
+#customers img{
+    width: 100px;
+    border-radius:50%;
+}
+
+#Learn img{
+    border-radius:30px;
+    padding: none;
+}
+/* Breakponit for medium*/
+
+@media(mon-width: 768px){
+    .newa-input{
+        width: 50%;
+    }
+}

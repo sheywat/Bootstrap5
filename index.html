@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- Option 1: Include in HTML -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-secondary text-dark navbar-dark fixed-top">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <h1>PEERSHIPPING</h1>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">SERVICES</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#support" class="nav-link">SUPPORT</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--showcase-->
+    <section class="bg-dark text-light text-md-start text-center pt-5 pb-3">
+        <div class="container">
+            <div class="d-md-flex align-items-center navbar-expand-lg">
+                <div class="px-md-5 pt-5">
+                    <h1>Send package at ease with <span class="text-primary">PEERSHIPPING</span></h1>
+                    <p class="lead py-2">Seamless delivery from your doorstep to any location in the world </p>
+                    <button class="btn btn-primary bt-large " data-bs-toggle="modal"
+                        data-bs-target="#registerModal">Book Now</button>
+                </div>
+                <img src="images/deliveryman.png" alt=""
+                    class="img-fluid d-none d-md-block bg-primary m-5 rounded-circle w-48 p-1">
+            </div>
+        </div>
+    </section>
+
+
+<!-- Modal -->
+<div class="modal" id="registerModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">Book a Frieght</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+  <label for="formGroupExampleInput" class="form-label">Name:</label>
+  <input type="email" class="form-control" id="formGroupExampleInput" placeholder="Enter fullname">
+</div>
+<div class="mb-3">
+  <label for="formGroupExampleInput2" class="form-label">Email:</label>
+  <input type="text" class="form-control" id="formGroupExampleInput2" placeholder=" Enter contact email">
+</div>
+<select class="form-select form-select-sm" aria-label=".form-select-sm example">
+  <option selected>Select Your Preferred Frieght</option>
+  <option value="1">Air Frieght</option>
+  <option value="2">Sea Freight</option>
+  <option value="3">Land Freight</option>
+</select>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Track Shippment-->
+
+    <section class="bg-primary text-light p-5" id="track">
+        <div class="container">
+            <div class="d-d-flex justify-content-between">
+                <h3 class="text-center text-md-start">Track Package</h3>
+                <div class="input-group track-input">
+                    <input type="text" class="form-control" placeholder="Enter your tracking number" />
+                    <button class="btn btn-success btn-lg" type="button" id="button-addon2">Track Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shipping categories-->
+    <section class="py-5" id="services">
+        <div class="container align-items-center">
+            <div class="row text-center g-3">
+                <div class="col-md">
+                    <div class="card bg-dark text-light">
+                        <img src="images/air_cargo.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Air Frieght</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                            <a href="#" class="btn btn-primary" id="about">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card bg-secondary text-light">
+                        <img src="images/sea-freight.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Sea Frieght</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                            <a href="#" class="btn btn-primary" id="about">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card bg-dark text-light">
+                        <img src="images/road.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Road Frieght</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card's content.</p>
+                            <a href="#about" class="btn btn-primary" id="about">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Intro section-->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="row aling-items-center justify-content-between">
+                <div class="col-md">
+                    <img src="images/logistics.png" alt="" class="img-fluid">
+                </div>
+                <div class="col-md text-center text-md-start">
+                    <h2>Delivery Across All Countries</h2>
+                    <p class="lead">We deliver across all Country with precise delivery date.</p>
+                    <p>At PeerShipping, we are one of the world's largest liner shipping companies.
+                        Operating more than 260 vessels, we offer an expeditious and a reliable international network of
+                        over 165 services to 120 countries and beyond. We have a fleet size of approximately 2.0 million
+                        TEU.
+                        Our belief in teamwork - driving us to deliver quality and innovation to rise above any
+                        challenge. Today, PEERSHIPPING has a global presence with more than 9,000 employees across over
+                        50 countries. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste placeat, tempora
+                        eaque aliquid iusto veniam nobis. Nostrum distinctio voluptas eveniet vero, quibusdam
+                        repellendus laborum obcaecati consequatur quaerat molestiae, qui perspiciatis. Lorem ipsum dolor
+                        sit, amet consectetur adipisicing elit. Beatae sapiente repudiandae molestias dolores vel
+                        laborum libero doloremque, soluta quae nesciunt repellat numquam iure maxime corrupti distinctio
+                        illum et ipsam. Quasi. Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur tempore
+                        amet blanditiis dignissimos ad ex, nam quas aspernatur, reprehenderit, totam distinctio
+                        accusamus facere omnis enim voluptatem voluptate magni illo. Reiciendis.</p>
+                    <a href="#" class="btn btn-success"><i class="bi bi-chevron-right"></i> Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Learn section-->
+
+    <section class="bg-dark py-5" id="Learn">
+        <div class="container">
+            <div class="row align-item-center justify-content-between text-center text-md-start text-light">
+                <div class="col-md">
+                    <h2>Sea Freight,Air Freight & Land Freight</h2>
+                    <p class="lead">Worry no more about sending package to your love one home and Abroad. We've got you
+                        covered on your package deliver with swift and reliable delivery.</p>
+                    <p> Enjoy reliable and efficient shipping solutions for local and global delivery
+                        needs. We ensure your parcels are delivered safely
+                        and on time, no matter the distance. We provide dedicated support during business hours to
+                        assist with your delivery inquiries and ensure you have the best delivery experience. Watch your
+                        items go from pick up to delivery in real time. We provide our customers with real-time
+                        tracking. and up-to-the-minute status report as well as the courier's live location. We have an
+                        unmatched portfolio of bespoke logistics solutions. We can help you move your goods from any
+                        point.
+                    </p><a href="#" class="btn btn-success"><i class="bi bi-chevron-right"></i> Learn More</a>
+                </div>
+                <div class="col -md">
+                    <img src="images/deliveryman.jpg" alt="" class="img-fluid p-2 p-md-2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Accordion code-->
+
+    <section class="py-3">
+        <div class="container">
+            <h2 style="text-align: center;">Frequently Asked Question</h2>
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            How Fast are your Delivery?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to
+                            demonstrate the <code>.accordion-flush</code> class. This is the first item's accordion
+                            body.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            Accordion Item #2
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to
+                            demonstrate the <code>.accordion-flush</code> class. This is the second item's accordion
+                            body. Let's imagine this being filled with some actual content.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseThree" aria-expanded="false"
+                            aria-controls="flush-collapseThree">
+                            Accordion Item #3
+                        </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse"
+                        aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to
+                            demonstrate the <code>.accordion-flush</code> class. This is the third item's accordion
+                            body. Nothing more exciting happening here in terms of content, but just filling up the
+                            space to make it look, at least at first glance, a bit more representative of how this would
+                            look in a real-world application.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--customers section-->
+
+    <section class="py-5 bg-primary" id="customers">
+        <div class="container">
+            <h2 class="text-light text-center">Customers Review</h2>
+            <p class="lead text-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae sit,
+                sed voluptatibus maxime eaque incidunt. Sed cupiditate perspiciatis quae fugit, quibusdam rerum! Illo
+                illum hic doloremque tempora, eaque a! Sed.</p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light text-center">
+                        <div class="card-body">
+                            <img src="images/customer1.jpg" alt="" class="rounded-circle img-fluid mb-3">
+                            <h2 class="card-title text-center">James Clerk</h2>
+                            <p class="card-text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Rerum
+                                at neque, numquam odio blanditiis voluptatum a iusto repellat deserunt labore ipsam.
+                                Possimus delectus sequi, fugiat numquam rem similique magnam quos!
+                            </p>
+                            <a href="#" class="bi bi-twitter text-dark mx-1"></a>
+                            <a href="#" class="bi bi-facebook text-dark mx-1"></a>
+                            <a href="#" class="bi bi-instagram text-dark mx-1"></a>
+                            <a href="#" class="bi bi-linkedin text-dark mx-1"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light text-center">
+                        <div class="card-body">
+                            <img src="images/team1.jpg" alt="" class="rounded-circle img-fluid mb-3">
+                            <h2 class="card-title text-center">Micheal Jordan</h2>
+                            <p class="card-text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Rerum
+                                at neque, numquam odio blanditiis voluptatum a iusto repellat deserunt labore ipsam.
+                                Possimus delectus sequi, fugiat numquam rem similique magnam quos!
+                            </p>
+                            <a href="#" class="bi bi-twitter text-dark mx-1"></a>
+                            <a href="#" class="bi bi-facebook text-dark mx-1"></a>
+                            <a href="#" class="bi bi-instagram text-dark mx-1"></a>
+                            <a href="#" class="bi bi-linkedin text-dark mx-1"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light text-center">
+                        <div class="card-body">
+                            <img src="images/customer2.jpg" alt="" class="rounded-circle img-fluid mb-3">
+                            <h2 class="card-title text-center">Laura Smith</h2>
+                            <p class="card-text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Rerum
+                                at neque, numquam odio blanditiis voluptatum a iusto repellat deserunt labore ipsam.
+                                Possimus delectus sequi, fugiat numquam rem similique magnam quos!
+                            </p>
+                            <a href="#" class="bi bi-twitter text-dark mx-1"></a>
+                            <a href="#" class="bi bi-facebook text-dark mx-1"></a>
+                            <a href="#" class="bi bi-instagram text-dark mx-1"></a>
+                            <a href="#" class="bi bi-linkedin text-dark mx-1"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card bg-light text-center">
+                        <div class="card-body">
+                            <img src="images/mancardheld.jpg" alt="" class="rounded-circle img-fluid mb-3">
+                            <h2 class="card-title text-center">Peter Paul</h2>
+                            <p class="card-text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Rerum
+                                at neque, numquam odio blanditiis voluptatum a iusto repellat deserunt labore ipsam.
+                                Possimus delectus sequi, fugiat numquam rem similique magnam quos!
+                            </p>
+                            <a href="#" class="bi bi-twitter text-dark mx-1"></a>
+                            <a href="#" class="bi bi-facebook text-dark mx-1"></a>
+                            <a href="#" class="bi bi-instagram text-dark mx-1"></a>
+                            <a href="#" class="bi bi-linkedin text-dark mx-1"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Contact Section-->
+
+    <section class="p-5" id="support">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md">
+                    <h2 class="text-center">Contact Info</h2>
+
+                    <ul class="list-group list-group-flush lead">
+                        <li class="list-group-item"><span class="fw-bold">Location:</span> Nigeria,US,Uk & Canada</li>
+                        <li class="list-group-item"><span class="fw-bold">Email:</span> peershipping@info.com</li>
+                        <li class="list-group-item"><span class="fw-bold">Phone:</span> +123456778 +296666666</li>
+                        <li class="list-group-item"><span class="fw-bold">Bookings:</span>
+                            bookings-peershipping@info.com</li>
+                    </ul>
+                </div>
+
+                <div class="col-md text-center">
+                    <img src="images/support.png" alt="" class="img-fluid w-50">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer Section-->
+    <section class="p-5 bg-secondary text-light">
+        <div class="container text-center">
+            <p class="lead">Copyright © 2026 PeerShipping</p>
+
+            <a href="#" class="position-fixed bottom-0 end-0 text-light p-1"><i class="bi bi-arrow-up-circle h1"></i></a>
+        </div>
+    </section>
+</body>
+
+</html>
